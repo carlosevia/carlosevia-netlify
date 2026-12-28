@@ -97,4 +97,54 @@
     justify-content: center;
   }
 
+  /* Homepage typography and spacing refinements */
+
+main {
+  padding-top: 52px;
+}
+
+main > h2 {
+  padding-bottom: 24px;
+}
+
+main > h2:first-child {
+  font-size: clamp(30px, 4vw, 42px);
+  padding-bottom: 12px;
+}
+
+.ce-home-identity > p {
+  padding: 0;
+}
+
+.ce-home-intro .ce-home-name {
+  font-size: 26px;
+  margin-bottom: 12px;
+}
+
+.ce-home-intro .ce-home-role {
+  font-size: 18px;
+  line-height: 1.4;
+  margin: 6px 0;
+}
+
+.ce-home-intro .ce-home-institution {
+  font-size: 20px;
+  margin: 12px 0;
+}
+
+.ce-home-actions .ce-button {
+  font-size: 15px;
+  padding: 9px 14px;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding-top: 28px;
+  }
+
+  .ce-home-intro .ce-home-name {
+    font-size: 24px;
+  }
+}
+
 }
