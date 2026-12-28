@@ -1,0 +1,51 @@
+{% assign profile = site.data.profile %}
+{% assign lang = page.lang | default: "en" %}
+{% assign roles = profile.roles[lang] %}
+
+<div class="ce-home-intro">
+
+  <div class="ce-home-portrait">
+    <img
+      src="{{ '/assets/img/uploads/ce.jpeg' | relative_url }}"
+      alt="{{ profile.name | escape }}">
+  </div>
+
+  <div class="ce-home-identity">
+
+    <p class="ce-home-name">
+      {{ profile.name }}, PhD
+    </p>
+
+    {% for role in roles %}
+      <p class="ce-home-role">{{ role }}</p>
+    {% endfor %}
+
+    <p class="ce-home-institution">
+      {{ profile.institution }}
+    </p>
+
+    <div class="ce-home-actions">
+      {% if lang == "es" %}
+        <a class="ce-button ce-button-primary"
+           href="{{ '/es/pages/research/' | relative_url }}">
+          Investigación
+        </a>
+        <a class="ce-button ce-button-secondary"
+           href="{{ '/es/pages/books/' | relative_url }}">
+          Libros
+        </a>
+      {% else %}
+        <a class="ce-button ce-button-primary"
+           href="{{ '/pages/research/' | relative_url }}">
+          Explore my research
+        </a>
+        <a class="ce-button ce-button-secondary"
+           href="{{ '/pages/books' | relative_url }}">
+          Books
+        </a>
+      {% endif %}
+    </div>
+
+  </div>
+
+</div>
