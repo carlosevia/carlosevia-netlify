@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Conferencias y medios
+title: Conversaciones y medios
 permalink: /es/pages/speaking/
 section: speaking
 lang: es
