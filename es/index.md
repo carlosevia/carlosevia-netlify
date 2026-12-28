@@ -12,13 +12,7 @@ description: >-
   la autoría estructurada y la intención algorítmica.
 ---
 
-![Carlos Evia Puerto](/assets/img/uploads/ce.jpeg)
-
-**{{ site.data.profile.name }}, PhD**
-
-**{{ site.data.profile.roles.es | join: " · " }}**
-
-{{ site.data.profile.institution }}
+{% include home-intro.html %}
 
 ## Mi trabajo
 
