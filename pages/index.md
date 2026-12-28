@@ -13,13 +13,8 @@ description: >-
   authoring, and algorithmic intention.
 ---
 
-![Carlos Evia Puerto](/assets/img/uploads/ce.jpeg)
+{% include home-intro.html %}
 
-**{{ site.data.profile.name }}, PhD**
-
-**{{ site.data.profile.roles.en | join: " · " }}**
-
-{{ site.data.profile.institution }}
 
 ## My work
 
