@@ -1,0 +1,45 @@
+name: Carlos Evia (Evia Puerto)
+given_name: Carlos
+family_name: Evia Puerto
+publishing_name: Carlos Evia
+
+institution: Virginia Tech
+college: College of Liberal Arts and Human Sciences
+school: School of Communication
+
+roles:
+  en:
+    - Professor of Communication
+    - Associate Dean of Strategic Initiatives and Information Technology
+  es:
+    - Profesor de Comunicación
+    - Decano asociado de Iniciativas Estratégicas y Tecnología de la Información
+
+faculty_since: 2004
+
+initiative: Tech for Humanity
+
+research:
+  en:
+    - Artificial intelligence and human communication
+    - Algorithmic intention
+    - Content operations
+    - Intelligent content systems
+    - Structured authoring
+    - Technology fluency
+  es:
+    - Inteligencia artificial y comunicación humana
+    - Intención algorítmica
+    - Operaciones de contenido
+    - Sistemas inteligentes de contenido
+    - Autoría estructurada
+    - Competencias tecnológicas
+
+links:
+  personal: https://www.carlosevia.com/
+  vt: https://liberalarts.vt.edu/departments-and-schools/school-of-communication/faculty/carlos-evia.html
+  github: https://github.com/carlosevia
+  experts: https://experts.vt.edu/2735-carlos-evia
+  scholar: https://scholar.google.com/citations?user=aQBOeR4AAAAJ
+
+reviewed: '2026-12-28'
