@@ -8,5 +8,9 @@
   {% if jekyll.environment == 'production' and site.analytics %}
     {% include analytics.html %}
   {% endif %}
+  {% if page.translation_id == "home" %}
+  <link rel="stylesheet"
+        href="{{ '/assets/css/homepage.css' | relative_url }}">
+{% endif %}
   <script async src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 </head>
