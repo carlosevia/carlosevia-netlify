@@ -3,9 +3,11 @@ layout: home
 title: Welcome
 permalink: /
 section: home
-description: Carlos Evia Puerto, Professor of Communication and Chief Technology
-  Officer at Virginia Tech, researching content operations, structured
-  authoring, and algorithmic intention in AI-driven information environments.
+description: >-
+  Carlos Evia (Evia Puerto), Professor of Communication and Associate Dean of
+  Strategic Initiatives and Information Technology at Virginia Tech,
+  researching artificial intelligence, content operations, structured
+  authoring, and algorithmic intention.
 intro_paragraph: ""
 ---
 ![Carlos Evia](/assets/img/uploads/ce.jpeg)
