@@ -1,11 +1,24 @@
 ---
 layout: page
-title: Books
-section: "{{name}}"
+title: Books and Publications
+section: books
+lang: en
+translation_id: books
 intro_paragraph: ""
+description: >-
+  Books by Carlos Evia Puerto on artificial intelligence,
+  content operations, technical communication, and
+  intelligent content systems.
 ---
-* [Outsourcing Technical Communication (co-edited with Barry Thatcher)](https://www.routledge.com/Outsourcing-Technical-Communication-Issues-Policies-and-Practices/Thatcher-Evia/p/book/9780415784658)
-* [Creating Intelligent Content with Lightweight DITA](book.html)
-* [Content Operations from Start to Scale](contentops.html)
-* [Technical Communication and the Discipline of Content (with Rebekka Andersen)](discipline.html)
-* [The Uninvited Author (with Sarah O'Keefe)](the-uninvited-author.html) 
+
+My books explore the relationships among content, technology,
+human communication, and professional practice. They connect
+academic scholarship with industry expertise and education.
+
+{% include professional-books.html %}
+
+## Other publications
+
+For journal articles, conference papers, book chapters,
+and other scholarly contributions, visit my
+[Google Scholar profile]({{ site.data.profile.links.scholar }}).
