@@ -4,6 +4,7 @@
   <link rel="icon" type="image/jpeg" href="{{ "/assets/img/uploads/ce.jpeg" | relative_url }}">
   <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}">
   {% seo %}
+  {% include hreflang.html %}
   {% if jekyll.environment == 'production' and site.analytics %}
     {% include analytics.html %}
   {% endif %}
