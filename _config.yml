@@ -16,9 +16,12 @@
 title: Carlos Evia Puerto, PhD
 email: cevia@vt.edu
 description: >- # this means to ignore newlines until "baseurl:"
-  Carlos Evia Puerto, Professor of Communication at Virginia Tech, researching
-  content operations, structured authoring, and algorithmic intention (intentio
-  algorithmi) in AI-driven information environments.
+  description: >-
+  Carlos Evia (Evia Puerto), Professor of Communication and Associate Dean
+  of Strategic Initiatives and Information Technology at Virginia Tech.
+  Researching artificial intelligence, algorithmic intention,
+  the kinetic behavior of information, content operations,
+  and structured authoring.
 baseurl: "" # the subpath of your site if applicable, e.g. /blog
 url: "https://www.carlosevia.com" # the base hostname & protocol for your site, e.g. https://example.com
 
@@ -30,7 +33,7 @@ social:
   links:
     - "https://github.com/carlosevia"
     - "https://scholar.google.com/citations?hl=en&user=aQBOeR4AAAAJ"
-    - "https://liberalarts.vt.edu/departments-and-schools/department-of-communication/faculty/carlos-evia.html"
+    - "https://liberalarts.vt.edu/departments-and-schools/school-of-communication/faculty/carlos-evia.html"
 
 # Permalink format (/blog/ is ignored for pages)
 permalink: /blog/:title
