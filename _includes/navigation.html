@@ -1,11 +1,52 @@
-{% assign navurl = page.url | remove: 'index.html' %}
+{% assign navurl = page.url | remove: 'index.html' | remove: '.html' %}
+{% assign current_lang = page.lang | default: 'en' %}
+{% assign navitems = include.navigation %}
+
+{% if include.localized and current_lang == 'es' %}
+  {% assign navitems = site.data.navigation_es %}
+{% endif %}
+
 <ul>
-{% for item in include.navigation %}
+{% for item in navitems %}
   <li>
-    <a href="{{ item.url }}"{% if item.url == navurl %} data-current="current page"{% endif %}>{{ item.text }}</a>
+    <a href="{{ item.url }}"{% if item.url == navurl %} data-current="current page" aria-current="page"{% endif %}>{{ item.text }}</a>
+
     {% if item.subitems %}
       {% include navigation.html navigation=item.subitems %}
     {% endif %}
   </li>
 {% endfor %}
+
+{% if include.localized %}
+  {% assign alternate = nil %}
+
+  {% if current_lang == 'es' %}
+    {% assign target_lang = 'en' %}
+    {% assign target_label = 'English' %}
+    {% assign fallback_url = '/' %}
+  {% else %}
+    {% assign target_lang = 'es' %}
+    {% assign target_label = 'Español' %}
+    {% assign fallback_url = '/es/' %}
+  {% endif %}
+
+  {% if page.translation_id %}
+    {% assign alternate = site.pages
+      | where: 'translation_id', page.translation_id
+      | where: 'lang', target_lang
+      | first %}
+  {% endif %}
+
+  <li class="language-switcher">
+    {% if alternate %}
+      <a href="{{ alternate.url | relative_url }}"
+         lang="{{ target_lang }}"
+         hreflang="{{ target_lang }}">{{ target_label }}</a>
+    {% else %}
+      <a href="{{ fallback_url | relative_url }}"
+         lang="{{ target_lang }}"
+         hreflang="{{ target_lang }}">{{ target_label }} (home)</a>
+    {% endif %}
+  </li>
+{% endif %}
 </ul>
