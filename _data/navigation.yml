@@ -1,8 +1,17 @@
-# specify main menu items here
-
-- text: Academic information
+- text: Academic Information
   url: /pages/academic-information
+
+- text: Research
+  url: /pages/research/
+
 - text: Books
   url: /pages/books
-- text: Other publications
-  url: https://scholar.google.com/citations?hl=en&user=aQBOeR4AAAAJ&view_op=list_works&gmla=AJsN-F4mXH4b8xnfa4yn4LdfS8f2kOw7nMYE6En57iVaiMcZW6OPtW7GbaeDK7mOs4vkgoslhW_vhxbr48_3Lsd-BlF5ZDUfl4C9ZE6PbZO12s-qHTr6bKs
+
+- text: Leadership
+  url: /pages/leadership/
+
+- text: Speaking
+  url: /pages/speaking/
+
+- text: Contact
+  url: /pages/contact/
