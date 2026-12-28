@@ -1,0 +1,100 @@
+/* Homepage professional introduction */
+
+.ce-home-intro {
+  display: grid;
+  grid-template-columns: minmax(120px, 190px) minmax(0, 1fr);
+  align-items: center;
+  gap: 2rem;
+  margin: 1.5rem 0 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.ce-home-portrait img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  margin: 0;
+}
+
+.ce-home-intro .ce-home-name {
+  font-size: 1.65rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 0.8rem;
+}
+
+.ce-home-intro .ce-home-role {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0.3rem 0;
+}
+
+.ce-home-intro .ce-home-institution {
+  color: #861f41;
+  font-weight: 600;
+  margin: 0.8rem 0;
+}
+
+/* Homepage action links */
+
+.ce-home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.ce-home-actions .ce-button {
+  display: inline-block;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid #861f41;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ce-home-actions .ce-button-primary {
+  background: #861f41;
+  color: #fff;
+}
+
+.ce-home-actions .ce-button-secondary {
+  background: transparent;
+  color: #861f41;
+}
+
+.ce-home-actions .ce-button:hover {
+  background: #64152f;
+  color: #fff;
+}
+
+.ce-home-actions .ce-button:focus-visible {
+  outline: 3px solid #861f41;
+  outline-offset: 3px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+
+  .ce-home-intro {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    text-align: center;
+  }
+
+  .ce-home-portrait {
+    max-width: 180px;
+    margin: 0 auto;
+  }
+
+  .ce-home-actions {
+    justify-content: center;
+  }
+
+}
