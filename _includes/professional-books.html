@@ -1,0 +1,53 @@
+{% assign lang = page.lang | default: "en" %}
+{% assign books = site.data.publications | sort: "year" | reverse %}
+
+<div class="professional-books">
+  {% for book in books %}
+    <article class="professional-book">
+
+      <h3>
+        {% if lang == "es" and book.page_es %}
+          <a href="{{ book.page_es | relative_url }}">
+            {{ book.title | escape }}
+          </a>
+        {% elsif book.page_en %}
+          <a href="{{ book.page_en | relative_url }}">
+            {{ book.title | escape }}
+          </a>
+        {% else %}
+          <a href="{{ book.url }}">
+            {{ book.title | escape }}
+          </a>
+        {% endif %}
+      </h3>
+
+      <p>
+        {{ book.contributors | join: ", " | escape }}
+        {% if book.role == "editor" %}
+          {% if lang == "es" %}
+            (edición)
+          {% else %}
+            (edited)
+          {% endif %}
+        {% endif %}
+        · {{ book.publisher }} · {{ book.year }}
+      </p>
+
+      <p>{{ book.summary[lang] | escape }}</p>
+
+      {% if book.open_access %}
+        <p>
+          <a href="{{ book.url }}">
+            {% if lang == "es" %}
+              Acceso abierto
+            {% else %}
+              Open access
+            {% endif %}
+          </a>
+        </p>
+      {% endif %}
+
+    </article>
+    {% unless forloop.last %}<hr>{% endunless %}
+  {% endfor %}
+</div>
