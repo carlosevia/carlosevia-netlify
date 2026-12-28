@@ -1,0 +1,100 @@
+- id: uninvited-author
+  title: "The Uninvited Author: AI, Intent, and the Future of Content"
+  contributors:
+    - Carlos Evia
+    - Sarah O'Keefe
+  role: author
+  year: 2026
+  publisher: Scriptorium
+  featured: true
+  page_en: /pages/the-uninvited-author
+  url: https://www.scriptorium.com/the-uninvited-author/
+  summary:
+    en: >
+      An examination of algorithmic intention,
+      authorship, accountability, and content
+      operations in the age of artificial intelligence.
+    es: >
+      Un análisis de la intención algorítmica,
+      la autoría, la responsabilidad y las operaciones
+      de contenido en la era de la inteligencia artificial.
+
+- id: discipline
+  title: "Technical Communication and the Discipline of Content: Considerations for Research, Training, and Career Readiness"
+  contributors:
+    - Rebekka Andersen
+    - Carlos Evia
+  role: author
+  year: 2025
+  publisher: Routledge
+  page_en: /pages/discipline
+  summary:
+    en: >
+      An investigation of how treating content as
+      computable data transforms professional roles,
+      competencies, and educational pathways.
+    es: >
+      Una investigación sobre cómo el tratamiento
+      del contenido como datos computables transforma
+      los perfiles profesionales, las competencias
+      y las trayectorias educativas.
+
+- id: contentops
+  title: "Content Operations from Start to Scale: Perspectives from Industry Experts"
+  contributors:
+    - Carlos Evia
+  role: editor
+  year: 2024
+  publisher: Virginia Tech Publishing
+  doi: "10.21061/content_operations_evia"
+  open_access: true
+  page_en: /pages/contentops
+  url: https://doi.org/10.21061/content_operations_evia
+  summary:
+    en: >
+      An open-access collection connecting industry
+      expertise with education and research in
+      content operations.
+    es: >
+      Una colección de acceso abierto que vincula
+      la experiencia de la industria con la educación
+      y la investigación en operaciones de contenido.
+
+- id: lwdita
+  title: "Creating Intelligent Content with Lightweight DITA"
+  contributors:
+    - Carlos Evia
+  role: author
+  year: 2019
+  release_date: "2018-12-17"
+  publisher: Routledge
+  page_en: /pages/book
+  summary:
+    en: >
+      An introduction to structured authoring,
+      computational thinking, and intelligent
+      content using Lightweight DITA.
+    es: >
+      Una introducción a la autoría estructurada,
+      el pensamiento computacional y el contenido
+      inteligente con Lightweight DITA.
+
+- id: outsourcing
+  title: "Outsourcing Technical Communication: Issues, Policies and Practices"
+  contributors:
+    - Barry Thatcher
+    - Carlos Evia
+  role: editor
+  year: 2007
+  publisher: Routledge
+  url: https://www.routledge.com/Outsourcing-Technical-Communication-Issues-Policies-and-Practices/Thatcher-Evia/p/book/9780415784658
+  summary:
+    en: >
+      An edited collection examining the global
+      distribution of technical communication work
+      and its professional and educational implications.
+    es: >
+      Una colección que examina la distribución
+      internacional del trabajo de comunicación
+      técnica y sus implicaciones profesionales
+      y educativas.
