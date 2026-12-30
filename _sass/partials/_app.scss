@@ -36,7 +36,7 @@ header {
 }
 
 // logo, is a grid item
-header > h1 {
+header > .site-title {
   display: inline-block;
   padding-bottom: 1rem;
   @media screen and (min-width: $screen-sm-min) {
@@ -102,6 +102,12 @@ main {
   @media screen and (min-width: $screen-md-min) {
     align-content: start;
   }
+}
+
+// space between a list and the paragraph that follows it
+main ul + p,
+main ol + p {
+  margin-top: 1.5rem;
 }
 
 // reset breaking fallbacks (e.g. widths) if CSS Grid is supported
@@ -179,4 +185,15 @@ footer {
   > small {
     grid-column: main;
   }
+}
+
+// footer links match the footer text; the states are listed so that they
+// override the global a:visited, a:hover and a:active colours
+footer a,
+footer a:visited,
+footer a:hover,
+footer a:active {
+  color: inherit;
+  text-decoration: underline;
+  border-bottom: 0;
 }

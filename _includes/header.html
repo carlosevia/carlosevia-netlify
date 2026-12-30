@@ -1,8 +1,8 @@
 <header>
 
-  <h1>
-    <a href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
-  </h1>
+  <p class="site-title">
+    <a href="{% if page.lang == 'es' %}{{ "/es/" | relative_url }}{% else %}{{ "/" | relative_url }}{% endif %}">{{ site.title | escape }}</a>
+  </p>
 
   <nav>
 {% include navigation.html navigation=site.data.navigation localized=true %}

@@ -11,8 +11,7 @@ main > h2 {
   padding-bottom: 24px;
 }
 
-main > h2:first-child {
-  font-size: clamp(30px, 4vw, 42px);
+main > h1 {
   padding-bottom: 12px;
 }
 
@@ -128,10 +127,6 @@ main > h2:first-child {
 
   main {
     padding-top: 20px;
-  }
-
-  main > h2:first-child {
-    font-size: 28px;
   }
 
   .ce-home-intro {
