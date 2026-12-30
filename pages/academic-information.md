@@ -17,7 +17,7 @@ I received my Ph.D. in Technical Communication and Rhetoric from the Department 
 
 ## Links
 
-* [My "official" webpage](https://liberalarts.vt.edu/departments-and-schools/school-of-communication/faculty/carlos-evia.html) on the Virginia Tech College of Liberal Arts and Human Sciences
+* [My "official" webpage](https://liberalarts.vt.edu/departments-and-schools/school-of-communication/faculty/carlos-evia.html) on the Virginia Tech College of Liberal Arts and Human Sciences website
 * [My GitHub profile](https://github.com/carlosevia) (full of weird experiments and half-abandoned LwDITA monsters).
 
 ## Student committees
