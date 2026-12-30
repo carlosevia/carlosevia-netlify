@@ -36,6 +36,4 @@ Iniciativas Estratégicas y Tecnología de la Información.
 - [Google Scholar]({{ site.data.profile.links.scholar }})
 - [Virginia Tech Experts]({{ site.data.profile.links.experts }})
 
-La [versión en inglés](/pages/academic-information)
-incluye el registro de comités académicos en los
-que he participado.
+El [registro de comités académicos](/pages/student-committees/) en los que he participado está disponible en inglés.
