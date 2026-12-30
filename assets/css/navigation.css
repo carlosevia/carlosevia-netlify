@@ -15,7 +15,7 @@ header {
    Site identity
    ======================================== */
 
-header > h1 > a {
+header > .site-title > a {
   display: inline-block;
   white-space: nowrap;
   font-size: 19px;
@@ -88,7 +88,7 @@ header .language-switcher a {
     gap: 5px;
   }
 
-  header > h1 > a {
+  header > .site-title > a {
     font-size: 18px;
   }
 

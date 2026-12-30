@@ -23,6 +23,8 @@ aborda la manera en que los sistemas inteligentes
 intervienen en la interpretación y producción del contenido,
 junto con autores, lectores y organizaciones.
 
+Esta línea de investigación sustenta mi trabajo con Sarah O’Keefe en [*The Uninvited Author*](/pages/the-uninvited-author).
+
 ## El comportamiento cinético de la información
 
 Me interesa cómo la información se mueve, se transforma

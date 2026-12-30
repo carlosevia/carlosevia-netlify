@@ -9,4 +9,6 @@ intro_paragraph: >-
 ---
 ![Cover of Creating Intelligent Content with Lightweight DITA](/assets/img/uploads/evia-book.jpg)
 
+Published by [Routledge](https://www.routledge.com/Creating-Intelligent-Content-with-Lightweight-DITA/Evia/p/book/9780815393825).
+
 * [Companion GitHub repository](https://github.com/carlosevia/lwdita-book) for the book (with errata and LwDITA updates)

@@ -36,7 +36,7 @@ en la formación en artes liberales.
 
 ## Libro más reciente
 
-*The Uninvited Author: AI, Intent, and the Future of Content*
+*[The Uninvited Author: AI, Intent, and the Future of Content](/pages/the-uninvited-author)*
 (2026), con Sarah O'Keefe, examina cómo la inteligencia
 artificial transforma las relaciones entre autores,
 lectores y contenido organizacional.

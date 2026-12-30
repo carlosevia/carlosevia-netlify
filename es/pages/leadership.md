@@ -8,7 +8,7 @@ translation_id: leadership
 intro_paragraph: ""
 ---
 
-Como {{ site.data.profile.roles.es[1] }} en Virginia Tech,
+Como {{ site.data.profile.roles.es[1] | replace_first: "Decano", "decano" }} en Virginia Tech,
 mi labor administrativa vincula la educación,
 la investigación, la tecnología y la colaboración
 interdisciplinaria.
@@ -21,14 +21,16 @@ en artes liberales.
 
 La iniciativa reúne perspectivas humanísticas,
 tecnológicas y de las ciencias sociales para preparar
-a estudiantes y docentes a comprender, utilizar
+a estudiantes y docentes para comprender, utilizar
 y evaluar críticamente las tecnologías emergentes.
+
+[Más información sobre Tech for Humanity (en inglés)](https://news.vt.edu/articles/2026/11/clahs-tech-for-humanity.html).
 
 ## Liderazgo en tecnologías de la información
 
 Mis responsabilidades incluyen la supervisión estratégica
 de las operaciones de tecnologías de la información
-del colegio y la participación en la gobernanza
+de la facultad y la participación en la gobernanza
 tecnológica de la universidad.
 
 ## Innovación interdisciplinaria
@@ -36,6 +38,10 @@ tecnológica de la universidad.
 Mi trabajo administrativo promueve la colaboración
 entre docentes, estudiantes y profesionales de
 distintas disciplinas.
+
+## Servicio profesional
+
+Soy coordinador de Iniciativas Académicas de la [Kinetic Information Association](https://kineticinfo.org/), una organización sin fines de lucro, independiente de proveedores, para profesionales del contenido, los datos, la semántica y la tecnología.
 
 ## Academia e industria
 

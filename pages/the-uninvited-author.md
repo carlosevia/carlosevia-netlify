@@ -16,7 +16,7 @@ In the rush to AI, many organizations have ignored the product liability, algori
 
 Central to the book's argument is the concept of **algorithmic intention** (*intentio algorithmi*) — the goal-directed shaping that an AI system imposes on content as it generates, ranks, or mediates it, apart from what the human author meant or what the reader wants. Where classical hermeneutics worked with the author's intent, the reader's intent, and the intent legible in the work itself, The Uninvited Author argues that a fourth force now shapes meaning before a human ever encounters it: the system's own directional pull.
 
-Recognizing algorithmic intention is what separates organizations that manage AI content risk from those simply surprised by it. The book treats algorithmic bias and fabrication not as isolated failures but as symptoms of an unexamined intentio algorithmi — and shows content operations teams how to identify, govern, and design for that intention rather than discover it after the fact.
+Recognizing algorithmic intention is what separates organizations that manage AI content risk from those simply surprised by it. The book treats algorithmic bias and fabrication as symptoms of an unexamined *intentio algorithmi*. It shows content operations teams how to identify, govern, and design for that intention before problems surface.
 
 Tailored for executives, content professionals, and educators, The Uninvited Author is full of practical advice to build sustainable AI operating models.
 

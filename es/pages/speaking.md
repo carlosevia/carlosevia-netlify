@@ -22,11 +22,15 @@ y las dimensiones humanas de la innovación tecnológica.
 - [From clay tablets to LLMs](https://www.scriptorium.com/2026/10/from-clay-tablets-to-llms-applying-communication-theory-to-ai-enabled-content-ops/).
   Pódcast de Scriptorium, octubre de 2026, en inglés.
 
+## Presentaciones seleccionadas
+
+- [Navigating ContentOps, DITA, Markdown, and AI: A ConVEx Atlas](https://vt-evia.github.io/convex-atlas-handout). ConVEx, Pittsburgh, abril de 2026, con Rebekka Andersen, en inglés.
+
 ## Temas para conferencias y conversaciones profesionales
 
 - Inteligencia artificial e intención algorítmica.
 - El comportamiento cinético de la información.
-- El futuro de la experiencia humana en las operaciones de contenido.
+- El futuro del conocimiento experto en las operaciones de contenido.
 - Contenido estructurado y sistemas inteligentes de información.
 - Competencias tecnológicas y artes liberales.
 - Colaboración entre academia e industria.

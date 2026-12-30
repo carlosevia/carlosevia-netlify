@@ -47,6 +47,10 @@ I am particularly interested in initiatives that connect
 the humanities and social sciences with computing,
 artificial intelligence, and emerging technologies.
 
+## Professional service
+
+I serve as Coordinator of Academic Initiatives for the [Kinetic Information Association](https://kineticinfo.org/), a vendor-neutral nonprofit for professionals in content, data, semantics, and technology.
+
 ## Academia and industry
 
 I welcome opportunities to connect academic research
