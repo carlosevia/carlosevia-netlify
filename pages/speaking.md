@@ -34,6 +34,14 @@ to AI-enabled content operations.
 
 [Listen to the conversation](https://www.scriptorium.com/2026/10/from-clay-tablets-to-llms-applying-communication-theory-to-ai-enabled-content-ops/).
 
+## Selected presentations
+
+### Navigating ContentOps, DITA, Markdown, and AI: A ConVEx Atlas
+
+ConVEx, Pittsburgh, April 2026. With Rebekka Andersen.
+
+[View the companion handout](https://vt-evia.github.io/convex-atlas-handout).
+
 ## Topics for talks and professional conversations
 
 - Artificial intelligence and algorithmic intention
@@ -41,7 +49,7 @@ to AI-enabled content operations.
 - The future of human expertise in content operations
 - Structured content and intelligent information systems
 - Technology fluency and the liberal arts
-- Collaboration between academia and industry.
+- Collaboration between academia and industry
 
 
 [Contact me](/pages/contact/).

@@ -24,7 +24,7 @@ This edited collection is released as an open educational resource published by 
 * **Operationalizing Content Creation**, Rahel Bailie and Carlos Evia
 * **Customer Experience and Content Operations**, Kevin P. Nichols
 * **Personalization and Content Operations**, Jeffrey MacIntyre
-* **Localization and Content Operation**s, Loy Searle
+* **Localization and Content Operations**, Loy Searle
 * **The Technology that Supports Content Operations**, Patrick Bosek
 * **Epilogue: You’re Here because of People**, Jonathan McFadden
 * **Afterword**, Jason Swarts.
