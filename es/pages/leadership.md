@@ -20,7 +20,7 @@ competencias tecnológicas en la formación
 en artes liberales.
 
 La iniciativa reúne perspectivas humanísticas,
-tecnológicas y de las ciencias sociales para preparar
+tecnológicas y de las ciencias sociales con el fin de preparar
 a estudiantes y docentes para comprender, utilizar
 y evaluar críticamente las tecnologías emergentes.
 

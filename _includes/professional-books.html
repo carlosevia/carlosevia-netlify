@@ -5,7 +5,7 @@
   {% for book in books %}
     <article class="professional-book">
 
-      <h3>
+      <h2>
         {% if lang == "es" and book.page_es %}
           <a href="{{ book.page_es | relative_url }}">
             {{ book.title | escape }}
@@ -19,7 +19,7 @@
             {{ book.title | escape }}
           </a>
         {% endif %}
-      </h3>
+      </h2>
 
       <p>
         {{ book.contributors | join: ", " | escape }}

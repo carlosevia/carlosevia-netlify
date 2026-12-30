@@ -110,6 +110,12 @@ main ol + p {
   margin-top: 1.5rem;
 }
 
+// book titles are h2 for the page outline but keep the smaller h3 look
+.professional-book > h2 {
+  font-size: 2rem;
+  padding-bottom: 2rem;
+}
+
 // reset breaking fallbacks (e.g. widths) if CSS Grid is supported
 // float, inline-block, table properties are already ignored by CSS Grid
 @supports (display: grid) {
